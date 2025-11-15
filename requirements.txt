@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.2.2
+psycopg2-binary==2.9.9
+venv-pack
+pyyaml
+user-agents
+requests
+beautifulsoup4
