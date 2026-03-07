@@ -37,7 +37,9 @@ The `ProductCrawler` class in `crawl_name_product.py` identifies products in the
 The system organizes data into a relational schema optimized for OLAP:
 
 * **Fact Table**: `fact_view_product_detail` (stores every view event).
-* **Dimension Tables**: `dim_product`, `dim_customer`, `dim_user_agent`, and `product_option`.
+* **Dimension Tables**: `dim_product`, `dim_customer`, `dim_user_agent`, `dim_location`, and `dim_date`.
+<img width="601" height="389" alt="Picture1" src="https://github.com/user-attachments/assets/f7132c24-644c-4070-9452-13f9e6e8a5b4" />
+
 
 ---
 
